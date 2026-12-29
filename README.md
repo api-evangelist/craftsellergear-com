@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CraftSellerGear provides equipment guides, cost calculators, and business advice for small sticker sellers. Their online planner lets users estimate production costs, compare in‑house versus outsourced manufacturing, and factor in material waste, labor time, and platform fees. All calculations run locally in the browser, and the site offers detailed guides on printers, cutters, and materials, helping hobbyists and micro‑entrepreneurs make informed decisions about scaling their sticker business.
+CraftSellerGear offers comprehensive equipment guides, pricing calculators, and business advice tailored for small sticker sellers and hobbyist manufacturers. Their web‑based planner lets users estimate production costs, compare in‑house versus outsourced manufacturing, and factor in material waste, labor time, platform fees, and packaging. All calculations run locally in the browser, and the site provides detailed guides on printers, cutters, materials, and business strategies, helping micro‑entrepreneurs make informed decisions about scaling their sticker business.
 
 **Areas:** Company · Stickers · CostCalculator · SmallBusiness · Manufacturing
 
@@ -74,9 +74,29 @@ Everything profiled for CraftSellerGear is published on APIs.io rather than in t
 
 ### APIs (1)
 
-- CraftSellerGear API — Sticker production cost calculator and equipment data API.
+- [CraftSellerGear API](https://apis.io/apis/craftsellergear-com/craftsellergear-api/) — Sticker production cost calculator and equipment data API.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [CraftSellerGear Agentic Access](https://apis.io/agentic-access/craftsellergear-com/craftsellergear-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CraftSellerGear API Rules](https://apis.io/rules/craftsellergear-com/craftsellergear-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [CraftSellerGear Domain Security](https://apis.io/security/craftsellergear-com/craftsellergear-com-domain-security/)
 
 ## Where to find this API
 
@@ -85,10 +105,63 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://craftsellergear.com/)
 - [Documentation](https://craftsellergear.com/api/v1)
 - [API reference](https://craftsellergear.com/api/v1)
+- [Privacy policy](https://craftsellergear.com/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/craftsellergear-com/](https://apis.io/providers/craftsellergear-com/).
+**Kin Score 20.5** — emerging · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 0.0 |
+| Contract governance | 65.5 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 22.6 |
+| Access clarity | 8.5 |
+
+**Agent readiness 11.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 9.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/craftsellergear-com/](https://apis.io/providers/craftsellergear-com/).
 
 ## How this profile is made
 
